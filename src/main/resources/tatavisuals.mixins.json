@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "package": "com.tatavisuals.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "CameraMixin",
+    "EntityMixin",
+    "HandledScreenMixin",
+    "HeldItemRendererMixin",
+    "WorldRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

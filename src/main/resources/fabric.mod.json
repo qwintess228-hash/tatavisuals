@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "tatavisuals",
+  "version": "${version}",
+  "name": "Tata Visuals",
+  "description": "A dark, modern visual client for Minecraft 1.21.4 with world effects, HUD elements and utilities.",
+  "authors": ["Tata"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.tatavisuals.TataVisualsClient"]
+  },
+  "mixins": ["tatavisuals.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
